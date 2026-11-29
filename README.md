@@ -8,16 +8,16 @@ The repository is intentionally source-free. Each project folder presents the ve
 
 | Project | Status | Core Technologies |
 |---|---|---|
-| [Salon Business Suite](01-Salon-Business-Suite/README.md) | Live Beta | React, TypeScript, Supabase, Netlify |
-| [LYDIA](02-LYDIA/README.md) | Advanced Prototype | Electron, React, TypeScript, MCP, LLM APIs |
-| [RouteFlow](03-RouteFlow/README.md) | Previously Used Beta — Currently Suspended | Flutter, Dart, Supabase, PostgreSQL, mapping APIs |
-| [Talk App](04-Talk-App/README.md) | Advanced Prototype — Real-device Tested | WebRTC, WebSocket, AudioWorklet, Silero VAD, OpenAI, Gemini |
-| [AI Creator Automation](05-AI-Creator-Automation/README.md) | MVP Candidate | Next.js, TypeScript, Supabase, provider APIs |
-| [FloorPlan 3D](06-FloorPlan-3D/README.md) | Advanced Prototype | Python, DXF processing, Three.js, WebSocket |
-| [VideoStock](07-VideoStock/README.md) | Advanced Operational Prototype | Python, OpenCV, OCR, PostgreSQL, web dashboard |
-| [Marketplace Platform](08-Marketplace-Platform/README.md) | MVP Candidate | React, TypeScript, Supabase, PostgreSQL, object storage |
-| [Demi TV Affiliate](09-Demi-TV-Affiliate/README.md) | Advanced Prototype | TypeScript, React, backend API, relational database |
-| [Livestream SaaS](10-Livestream-SaaS/README.md) | Early Infrastructure Prototype | Next.js, TypeScript, Socket.IO, WebRTC interfaces |
+| [Salon Business Suite](01-Salon-Business-Suite/README.md) | Live Beta | Vanilla JavaScript, PWA, Supabase/PostgreSQL, PL/pgSQL, Netlify |
+| [LYDIA](02-LYDIA/README.md) | Advanced Prototype | TypeScript, React, Three.js, Claude Agent SDK, MCP, WebSocket |
+| [RouteFlow](03-RouteFlow/README.md) | Previously Used Beta — Currently Suspended | Kotlin, Android, Room, Supabase/PostgreSQL, Leaflet, Google Routes API |
+| [Talk App](04-Talk-App/README.md) | Advanced Prototype — Real-device Tested | JavaScript, Node.js, WebRTC, WebSocket, AudioWorklet, Gemini/OpenAI Realtime APIs |
+| [AI Creator Automation](05-AI-Creator-Automation/README.md) | MVP Candidate | TypeScript, Hono, React, SQLite, FFmpeg, provider APIs |
+| [FloorPlan 3D](06-FloorPlan-3D/README.md) | Advanced Prototype | TypeScript, Three.js, DXF Parser, WebGL, Vite |
+| [VideoStock](07-VideoStock/README.md) | Advanced Operational Prototype | Python, FastAPI, SQLite, OpenCV, FFmpeg, RapidOCR |
+| [Marketplace Platform](08-Marketplace-Platform/README.md) | MVP Candidate | Next.js 16, React 19, TypeScript, PostgreSQL, Prisma |
+| [Demi TV Affiliate](09-Demi-TV-Affiliate/README.md) | Advanced Prototype | Node.js, Express, SQLite, YouTube Analytics API, OAuth 2.0 |
+| [Livestream SaaS](10-Livestream-SaaS/README.md) | Early Infrastructure Prototype | TypeScript, NestJS, Next.js, PostgreSQL, Socket.IO, Redis/BullMQ |
 
 ## Engineering Focus
 
